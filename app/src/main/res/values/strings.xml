@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Portfolio</string>
+    <dimen name="padding_small">8dp</dimen>
+    <dimen name="padding_normal">16dp</dimen>
+    <dimen name="card_height">96dp</dimen>
+    <dimen name="icon_size">22dp</dimen>
+    <dimen name="indicator_height">6dp</dimen>
+    <dimen name="bottom_nav_height">72dp</dimen>
+    <dimen name="fab_margin_bottom">14dp</dimen>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

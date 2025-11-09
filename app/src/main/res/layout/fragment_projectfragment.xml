@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/project_fragment_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingTop="8dp">
+
+    <!-- Search bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_margin="@dimen/padding_normal"
+        android:orientation="horizontal"
+        android:background="@drawable/search_bar_bg"
+        android:paddingHorizontal="12dp"
+        android:gravity="center_vertical"
+        android:layout_gravity="top">
+
+        <EditText
+            android:id="@+id/et_search"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@null"
+            android:hint="Search a project"
+            android:textSize="14sp"
+            android:inputType="text"
+            android:singleLine="true"/>
+
+        <ImageView
+            android:id="@+id/iv_search_icon"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginStart="8dp"
+            android:src="@drawable/group_16" />
+    </LinearLayout>
+
+    <!-- RecyclerView for project list -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_projects"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="72dp"
+        android:clipToPadding="false"
+        android:paddingHorizontal="@dimen/padding_normal"
+        android:paddingBottom="10dp" />
+
+    <!-- Filter Floating Button -->
+    <LinearLayout
+        android:id="@+id/btn_filter"
+        android:layout_width="120dp"
+        android:layout_height="40dp"
+        android:layout_gravity="bottom|center_horizontal"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingHorizontal="12dp"
+        android:elevation="4dp">
+
+        <ImageView
+            android:layout_width="130dp"
+            android:layout_height="40dp"
+            android:src="@drawable/group_22"
+            android:layout_marginEnd="6dp"/>
+
+    </LinearLayout>
+
+</FrameLayout>
